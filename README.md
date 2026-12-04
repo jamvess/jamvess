@@ -1,4 +1,4 @@
-<h1 align="left">Hi Hi Hi, everybody</h1>
+<h1 align="left">Hi, everybody</h1>
 <h4 align="left">I'm a Vessapoo Sawangwong from Thailand. I'm studying at Darrunsikkhalai school. I love to study about coding.</h4>
 
 <h3 align="left">Connect with me:</h3>
